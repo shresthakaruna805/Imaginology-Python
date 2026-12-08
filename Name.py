@@ -1,3 +1,10 @@
 name = input("Enter your name: ")
+age =int(input("Enter your age: "))
+height =float(input("Enter your height: "))
+email =input("Enter your email: ")
 
-print("Welcome", name )
+print("\nWelcome", name )
+print("Name:" , name)
+print("Age:" , age)
+print("Height: " , height)
+print("Email: " , email)
